@@ -1,0 +1,38 @@
+Welcome to the WALB wiki!
+# WALB ( Wireless Attack Launch Box ) 
+## What is WALB ?
+* WALB is a Raspberry Pi2/Pi3 and HackRF based lanch box sized portable RF signal generator.
+* The intended purpose of the WALB development is to test or demonstrate the security issue of wireless devices. 
+* By preparing a I/Q binary data, it is possible to generate any signal in the frequency range available to HackRF.
+* For GPS and ADS-B, real time signal generator module is included in WALB.
+* It uses HackRF as a SDR unit with enhanced GPS-SDR-SIM for GPS signal generation.
+* It has a 8x2 LCD and a rotary encoder with two color LED and a push switch for the operation of WALB.
+* Since WALB works with battery powered, you can use it any where you like.
+* Adding new simulation scenario or signal generation, it can be achieved by SSH login and simply edit the menu items using your favorite text editor. 
+* By preparing the binary I / Q signal file of 8 bit signed, you can generate arbitrary RF signals.
+* To do so, you simply need to edit and add TEXT menu items specifying the filename of I/Q file, frequency, and sample rate.
+* If you prepare an external program to generate the I / Q signal in real time,you can also add the program and/or script in the menu. 
+* You can set or chose GPS spoofing scenario by predefined location and/or date & time.
+
+![PICT](http://git.lab.local/adviser/Wireless_Attack_Launch_Box/raw/master/WALB.png)
+
+# Prerequisites.
+## software
+You need to install GPS-SDR-SIM,HackRF host tools, and WireringPi on RaspberryPi.<br>
+Rapsberry Pi3 is highly recomended for better performance of the real time signal generation.<br>
+The installation instruction links are as follows.<br> 
+RaspberryPi:
+https://www.raspberrypi.org/<br>
+GPS-SDR-SIM: 
+https://github.com/osqzss/gps-sdr-sim<br>
+HackRF:
+https://github.com/mossmann/hackrf<br>
+WireringPi:
+http://wiringpi.com/download-and-install/
+<br>
+## major parts
+* HackRF
+* Raspberry Pi 2 or 3
+* Illuminated Red/Green Rotary Encoder ( such as from Sparkfun).
+* 2x8 LCD with I2C I/F
+* mobile battery
