@@ -38,6 +38,8 @@ http://wiringpi.com/download-and-install/
 * mobile battery
 
 # Usage demo video links.<br>
+* GPS spoofing against Car Navi.<br>
+https://www.youtube.com/watch?v=YwJCk-ne4R0<br>
 * Wave form of fake ADS-B signal<br>
 https://www.youtube.com/watch?v=V56v5p01J9o<br>
 * Wireless Attack Launch Box operation demo. (Length: 3 minutes)<br>
