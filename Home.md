@@ -37,7 +37,13 @@ http://wiringpi.com/download-and-install/
 * 2x8 LCD with I2C I/F
 * mobile battery
 
-### Rotary Encoder
+### schematic 
+/* Raspberry Pi 2/3 GPIO wireringPi */
+#define A     0   // encoder A
+#define B     1   // encoder B
+#define RED   2   // LED RED
+#define GREEN 3   // LED GREEN
+#define SW    4   // Push SW
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png)
 
 # Usage demo video links.<br>
