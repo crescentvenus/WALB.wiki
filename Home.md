@@ -31,13 +31,13 @@ WireringPi:
 http://wiringpi.com/download-and-install/
 <br>
 ## major parts
-* HackRF
 * Raspberry Pi 2 or 3
+* HackRF
 * Illuminated Red/Green Rotary Encoder ( such as from Sparkfun).
 * 2x8 LCD with I2C I/F
 * mobile battery
 
-### Schematic 
+### Schematic, pin assignments
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/schematic.png)<br>
 * Rotary encoder
 <pre>
