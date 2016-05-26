@@ -37,7 +37,7 @@ http://wiringpi.com/download-and-install/
 * 2x8 LCD with I2C I/F
 * mobile battery
 
-### schematic 
+### Schematic 
 <pre>
 /* Raspberry Pi 2/3 GPIO wireringPi */
  #define A     0   // encoder A
