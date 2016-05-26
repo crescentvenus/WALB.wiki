@@ -1,5 +1,4 @@
-Welcome to the WALB wiki!
-# WALB ( Wireless Attack Launch Box ) 
+# Welcome to the WALB ( Wireless Attack Launch Box )  wiki!#
 ## What is WALB ?
 * WALB is a Raspberry Pi-2/3 and HackRF based lunch box size portable RF signal generator.
 * The intended purpose of the WALB development is to test or demonstrate the security issue of wireless devices. 
