@@ -38,6 +38,7 @@ http://wiringpi.com/download-and-install/
 * mobile battery
 
 ### Schematic 
+
 * Rotary encoder
 <pre>
 /* Raspberry Pi 2/3 GPIO wireringPi */
@@ -48,7 +49,7 @@ http://wiringpi.com/download-and-install/
  #define SW    4   // Push SW
 </pre>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png)<br>
-* LCD
+* LCD<br>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/LCD.png)<br>
 
 # Usage demo video links.<br>
