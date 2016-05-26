@@ -37,7 +37,7 @@ http://wiringpi.com/download-and-install/
 * mobile battery
 
 ### Schematic, pin assignments
-![PICT](https://github.com/crescentvenus/WALB/blob/master/images/schematic.png)<br>
+
 * Rotary encoder
 <pre>
 /* Raspberry Pi 2/3 GPIO wireringPi */
@@ -46,13 +46,15 @@ http://wiringpi.com/download-and-install/
  #define RED   2   // LED RED
  #define GREEN 3   // LED GREEN
  #define SW    4   // Push SW
-</pre>
-<table><tr><td>Rotary encoder</td><td>LCD</td></tr>
+</pre><br>
+<table><tr><td>Block diagram</td><td>Rotary encoder</td><td>LCD</td></tr>
 <tr><td>
+![PICT](https://github.com/crescentvenus/WALB/blob/master/images/schematic.png)<br>
+</td><td>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/rotary_enc.png)<br>
 </td><td>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/LCD.png)<br>
-</tr></table>
+</tr></table><br>
 # Example of generated I/Q signals
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/iq_signal.png)<br>
 # Usage demo video links.<br>
