@@ -13,7 +13,7 @@
 * If you prepare an external program to generate the I / Q signal in real time,you can also add the program and/or script in the menu. 
 * You can set or chose GPS spoofing scenario by predefined user motion and/or date & time.
 
-![PICT](https://github.com/crecentmoon/WALB/blob/master/WALB2.png)
+![PICT](https://github.com/crecentmoon/WALB/blob/master/images/WALB2.png)
 
 # Prerequisites.
 ## software
@@ -37,7 +37,7 @@ http://wiringpi.com/download-and-install/
 * mobile battery
 
 ### Schematic, pin assignments
-![PICT](https://github.com/crescentvenus/WALB/blob/master/schematic.png)<br>
+![PICT](https://github.com/crescentvenus/WALB/blob/master/images/schematic.png)<br>
 * Rotary encoder
 <pre>
 /* Raspberry Pi 2/3 GPIO wireringPi */
@@ -47,9 +47,9 @@ http://wiringpi.com/download-and-install/
  #define GREEN 3   // LED GREEN
  #define SW    4   // Push SW
 </pre>
-![PICT](https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png)<br>
+![PICT](https://github.com/crescentvenus/WALB/blob/master/images/rotary_enc.png)<br>
 * LCD<br>
-![PICT](https://github.com/crescentvenus/WALB/blob/master/LCD.png)<br>
+![PICT](https://github.com/crescentvenus/WALB/blob/master/images/LCD.png)<br>
 
 # Usage demo video links.<br>
 * GPS spoofing against Car Navi.<br>
