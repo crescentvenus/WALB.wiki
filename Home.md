@@ -38,7 +38,7 @@ http://wiringpi.com/download-and-install/
 * mobile battery
 
 ### Rotary Encode
-https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png
+![PICT](https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png)
 
 # Usage demo video links.<br>
 * GPS spoofing against Car Navi.<br>
