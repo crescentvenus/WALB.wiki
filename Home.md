@@ -37,8 +37,6 @@ http://wiringpi.com/download-and-install/
 * mobile battery
 
 ### Schematic, pin assignments
-
-* Rotary encoder
 <pre>
 /* Raspberry Pi 2/3 GPIO wireringPi */
  #define A     0   // encoder A
@@ -55,6 +53,7 @@ http://wiringpi.com/download-and-install/
 </td><td>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/LCD.png)<br>
 </tr></table><br>
+<br>
 # Example of generated I/Q signals
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/iq_signal.png)<br>
 # Usage demo video links.<br>
