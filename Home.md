@@ -37,6 +37,9 @@ http://wiringpi.com/download-and-install/
 * 2x8 LCD with I2C I/F
 * mobile battery
 
+### Rotary Encode
+https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png
+
 # Usage demo video links.<br>
 * GPS spoofing against Car Navi.<br>
 https://www.youtube.com/watch?v=YwJCk-ne4R0<br>
