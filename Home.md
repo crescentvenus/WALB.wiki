@@ -47,9 +47,12 @@ http://wiringpi.com/download-and-install/
  #define GREEN 3   // LED GREEN
  #define SW    4   // Push SW
 </pre>
+<table><tr><td>Rotary encoder</td><td>LCD</td></tr>
+<tr><td>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/rotary_enc.png)<br>
-* LCD<br>
+</td><td>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/LCD.png)<br>
+</tr></table>
 # Example of generated I/Q signals
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/iq_signal.png)<br>
 # Usage demo video links.<br>
