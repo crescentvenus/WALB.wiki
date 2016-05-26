@@ -38,7 +38,7 @@ http://wiringpi.com/download-and-install/
 * mobile battery
 
 ### Schematic 
-
+![PICT](https://github.com/crescentvenus/WALB/blob/master/schematic.png)<br>
 * Rotary encoder
 <pre>
 /* Raspberry Pi 2/3 GPIO wireringPi */
