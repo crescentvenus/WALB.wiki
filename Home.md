@@ -37,7 +37,7 @@ http://wiringpi.com/download-and-install/
 * 2x8 LCD with I2C I/F
 * mobile battery
 
-### Rotary Encode
+### Rotary Encoder
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png)
 
 # Usage demo video links.<br>
