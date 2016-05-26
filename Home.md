@@ -38,6 +38,7 @@ http://wiringpi.com/download-and-install/
 * mobile battery
 
 ### Schematic 
+* Rotary encoder
 <pre>
 /* Raspberry Pi 2/3 GPIO wireringPi */
  #define A     0   // encoder A
@@ -47,7 +48,8 @@ http://wiringpi.com/download-and-install/
  #define SW    4   // Push SW
 </pre>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png)
-
+* LCD
+![PICT](https://github.com/crescentvenus/WALB/blob/master/LCD.png)
 # Usage demo video links.<br>
 * GPS spoofing against Car Navi.<br>
 https://www.youtube.com/watch?v=YwJCk-ne4R0<br>
