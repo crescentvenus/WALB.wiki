@@ -50,8 +50,7 @@ http://wiringpi.com/download-and-install/
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/rotary_enc.png)<br>
 * LCD<br>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/LCD.png)<br>
-
-# Examples of generated I/Q signals
+# Example of generated I/Q signals
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/iq_signal.png)<br>
 # Usage demo video links.<br>
 * GPS spoofing against Car Navi.<br>
