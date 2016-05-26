@@ -47,9 +47,10 @@ http://wiringpi.com/download-and-install/
  #define GREEN 3   // LED GREEN
  #define SW    4   // Push SW
 </pre>
-![PICT](https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png)
+![PICT](https://github.com/crescentvenus/WALB/blob/master/rotary_enc.png)<br>
 * LCD
-![PICT](https://github.com/crescentvenus/WALB/blob/master/LCD.png)
+![PICT](https://github.com/crescentvenus/WALB/blob/master/LCD.png)<br>
+
 # Usage demo video links.<br>
 * GPS spoofing against Car Navi.<br>
 https://www.youtube.com/watch?v=YwJCk-ne4R0<br>
