@@ -11,7 +11,7 @@
 * When you want to add new function, you simply need to edit and add TEXT menu items specifying the script file name to start. The script file usually include I/Q binary file name, frequency, and sample rate.
 * If you prepare an external program to generate the I / Q signal in real time,you can also add the program and/or script in the menu. 
 * You can set or chose GPS spoofing scenario by predefined user motion and/or date & time.
-* Since the Radio regulation is different from one country to another, when you run the test, you have to follow your regional  regulation. #red 
+* Since the Radio regulation is different from one country to another, when you run the test, you have to follow your regional  regulation.
 
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/WALB.gif)
 
