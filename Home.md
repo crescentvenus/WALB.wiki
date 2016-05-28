@@ -8,8 +8,7 @@
 * It has a 8x2 LCD and a rotary encoder with two color LED and a push switch for the operation of WALB.
 * Since WALB works with battery powered, you can use it any where you like.
 * Adding new simulation scenario or signal generation, it can be achieved by SSH login and simply edit the menu items using your favorite text editor. 
-* By preparing the binary I / Q signal file of 8 bit signed, you can generate arbitrary RF signals.
-* To do so, you simply need to edit and add TEXT menu items specifying the filename of I/Q file, frequency, and sample rate.
+* When you want to add new function, you simply need to edit and add TEXT menu items specifying the script file name to start. The script file usually include I/Q binary file name, frequency, and sample rate.
 * If you prepare an external program to generate the I / Q signal in real time,you can also add the program and/or script in the menu. 
 * You can set or chose GPS spoofing scenario by predefined user motion and/or date & time.
 
