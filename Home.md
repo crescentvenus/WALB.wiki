@@ -1,6 +1,6 @@
 # Welcome to the WALB ( Wireless Attack Launch Box )  wiki!#
 ## What is WALB ?
-* WALB is a Raspberry Pi-2/3 and HackRF based lunch box size portable RF signal generator.
+* &color(red) { 赤 }WALB is a Raspberry Pi-2/3 and HackRF based lunch box size portable RF signal generator.
 * The intended purpose of the WALB development is to test or demonstrate the security issue of wireless devices such as GPS week number rollover.
 * By preparing a I/Q binary data, it is possible to generate any signal in the frequency range available to HackRF.
 * For GPS and ADS-B, real time signal generator module is included in WALB.
