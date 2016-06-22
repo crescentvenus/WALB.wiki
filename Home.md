@@ -66,8 +66,6 @@ https://www.youtube.com/watch?v=SIPCqLmJFig<br>
 https://www.youtube.com/watch?v=-V4KLIqEzQg<br>
 * GPS time spoofing demo intended to test GPS week number rollover issue. (Length: 140 seconds)<br>
 https://www.youtube.com/watch?v=mEU5RjRJ2lI<br>
-* GSP spoofing detection by android Tablet. (Length: 90 seconds)<br>
-https://youtu.be/Hfqm7aartGw<br>
 * ADS-B replay attack demo.( Length: 2 minites)<br>
 https://www.youtube.com/watch?v=APc1hreOkYU<br>
 * Wave form of fake ADS-B signal<br>
