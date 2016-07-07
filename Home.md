@@ -53,6 +53,9 @@ http://wiringpi.com/download-and-install/
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/LCD.png)<br>
 </tr></table><br>
 
+# Example of wired connection test setup.
+![PICT](https://github.com/crescentvenus/WALB/blob/master/images/test_setup2.png)<br>
+
 # Example of generated I/Q signals
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/iq_signal.png)<br>
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/adsb_wave.png)<br>
