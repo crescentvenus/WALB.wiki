@@ -54,7 +54,7 @@ http://wiringpi.com/download-and-install/
 </tr></table><br>
 
 # Example of wired connection test setup.
-![PICT](https://github.com/crescentvenus/WALB/blob/master/images/test_setup2.png)<br>
+<img src="https://github.com/crescentvenus/WALB/blob/master/images/test_setup2.png" width="480px"><br>
 
 # Example of generated I/Q signals
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/iq_signal.png)<br>
