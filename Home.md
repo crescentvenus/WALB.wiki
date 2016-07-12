@@ -53,7 +53,7 @@ http://wiringpi.com/download-and-install/
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/LCD.png)<br>
 </tr></table><br>
 
-# Example of wired connection test setup.
+# Example of cable connection test setup.
 <img src="https://github.com/crescentvenus/WALB/blob/master/images/test_setup2.png" width="480px"><br>
 
 # Example of generated I/Q signals
