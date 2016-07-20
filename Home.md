@@ -61,6 +61,8 @@ http://wiringpi.com/download-and-install/
 ![PICT](https://github.com/crescentvenus/WALB/blob/master/images/adsb_wave.png)<br>
 https://www.youtube.com/watch?v=z96sjSfNuvs&feature=youtu.be<br>
 # Usage demo video links.<br>
+* Interactive location setting demo<br>
+https://youtu.be/vxoXGZe879g<br>
 * GPS spoofing against Car Navi.<br>
 https://www.youtube.com/watch?v=YwJCk-ne4R0<br>
 * Wireless Attack Launch Box operation demo. (Length: 3 minutes)<br>
